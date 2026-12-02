@@ -42,6 +42,18 @@ async function getItems() { //method used to get items from the api and adds the
                 return;
             }
 
+            const searchInput = document.getElementById("search-input");
+
+            searchInput.addEventListener("input", () => {
+                const search = searchInput.value.toLowerCase();
+                const rows = tablebody.querySelectorAll("tr");
+
+                rows.forEach(row => {
+                    const title = row.firstElementChild.textContent.toLowerCase();
+                    row.hidden = !title.includes(search);
+    });
+});
+
         filteredItems.forEach(item => {
             let row = document.createElement("tr");
             row.dataset.id = item.id;

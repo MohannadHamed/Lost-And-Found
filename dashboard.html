@@ -14,15 +14,14 @@
 
 
             <div class="logo">
-                <span class="logo-icon">♥</span>
-                <h2>Lost &amp; Found</h2>
+                <img src="images/Purple_Lost_Found_Illustration_xlarge.png" alt="Lost and Found Logo">
             </div>
 
 
             <ul class="nav-links">
 
                 <li>
-                    <a href="index.html" >
+                    <a href="index.html" class="active">
                         <img src="images/home.png" alt="Home">
                         Home
                     </a>
@@ -43,7 +42,7 @@
                 </li>
 
                 <li>
-                    <a href="dashboard.html" class="active">
+                    <a href="dashboard.html">
                         <img src="images/dashboard.png" alt="Dashboard">
                         Dashboard
                     </a>
@@ -75,6 +74,15 @@
 
         </nav>
     </header>
+    
+    <div id="filter-banner" class="filter-banner" style="display: none;">
+        <span id="filter-text"></span>
+        <a href="dashboard.html" class="clear-filter-btn">Show All</a>
+    </div>
+
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search items by name...">
+    </div>
 
     <div class="table-container">
         <table>
@@ -96,10 +104,6 @@
         </table>
     </div>
 
-    <div id="filter-banner" class="filter-banner" style="display: none;">
-        <span id="filter-text"></span>
-        <a href="dashboard.html" class="clear-filter-btn">Show All</a>
-    </div>
 
     <footer class="footer">
 
