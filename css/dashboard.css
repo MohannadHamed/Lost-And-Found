@@ -1,5 +1,10 @@
 .table-container{
-    width: 100%;
+    width: 95%;
+    max-width: 1300px;
+    margin: 24px auto 60px;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 5px 22px #E7D0F8;
     overflow-x: auto;
     
     table{
@@ -12,8 +17,8 @@
         border-bottom: 1px solid #e2e8f0;
     }
     thead{
-        background-color: #f1f5f9;
-        color: #1e293b;
+        background-color: #EBD7FC;
+        color: #51277F;
         border-bottom: 2px solid #cbd5e1;
     }
 
@@ -46,13 +51,14 @@
         padding: 6px 12px; 
         border-radius: 6px; 
         cursor: pointer;
+        margin-right: 6px;
     }
     .edit-btn{
-        background-color: #2563eb;
+        background-color: #7138A5;
         color: #ffffff;
     }
     .edit-btn:hover{
-        background-color: #1d4ed8;
+        background-color: #542A86;
     }
     .delete-btn{
         background-color: #dc2626;
@@ -61,4 +67,42 @@
     .delete-btn:hover{
         background-color: #b91c1c;
     }
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer{
+    margin-top: auto;
+}
+
+.filter-banner{
+    width: fit-content;
+    max-width: 1300px;
+    margin: 20px auto -10px;
+    padding: 12px 20px;
+    background-color: #ffffff;
+    border-radius: 999px;
+    box-shadow: 0 px 15px #E7D0F8;
+    justify-content: space-between;
+    gap: 16px;
+    align-items: center;
+    font-weight: bold;
+    color: #51277F;
+}
+
+.clear-filter-btn {
+    background-color: #7138A5;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+}
+
+.clear-filter-btn:hover {
+    background-color: #542A86;
 }

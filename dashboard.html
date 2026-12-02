@@ -7,7 +7,75 @@
     <link rel="stylesheet" href="css/global.css">
     <link rel="stylesheet" href="css/dashboard.css">
 </head>
+
 <body>
+    <header class="header">
+        <nav class="navbar">
+
+
+            <div class="logo">
+                <span class="logo-icon">♥</span>
+                <h2>Lost &amp; Found</h2>
+            </div>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html" >
+                        <img src="images/home.png" alt="Home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <img src="images/how_it_works.png" alt="How it works">
+                        How it works
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <img src="images/categories-icon.png" alt="Categories">
+                        Categories
+                    </a>
+                </li>
+
+                <li>
+                    <a href="dashboard.html" class="active">
+                        <img src="images/dashboard.png" alt="Dashboard">
+                        Dashboard
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <div class="nav-actions">
+
+                <a href="login.html" class="login-btn">
+                    <img src="images/profile.png" alt="Login">
+                    Login
+                </a>
+
+                <a href="settings.html" class="nav-icon">
+                    <img src="images/settings.png" alt="Settings">
+                </a>
+
+                <a href="notifications.html" class="nav-icon">
+                    <img src="images/notifications.png" alt="Notifications">
+                </a>
+
+                <button class="menu-toggle">
+                    <img src="images/menu-icon-purple-bigger.png" alt="Menu">
+                </button>
+
+            </div>
+
+        </nav>
+    </header>
+
     <div class="table-container">
         <table>
             <thead>
@@ -28,7 +96,78 @@
         </table>
     </div>
 
+    <div id="filter-banner" class="filter-banner" style="display: none;">
+        <span id="filter-text"></span>
+        <a href="dashboard.html" class="clear-filter-btn">Show All</a>
+    </div>
 
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-logo">
+                <span class="footer-logo-icon">♥</span>
+                <h2>Lost &amp;<br>Found</h2>
+            </div>
+
+            <div class="footer-description">
+                <p>
+                    Helping people reconnect
+                    <br>
+                    with their belongings. ♡
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <div class="quick-links">
+                    <a href="index.html">Home</a>
+                    <span>•</span>
+                    <a href="#">How it works</a>
+                    <span>•</span>
+                    <a href="#">Categories</a>
+                    <span>•</span>
+                    <a href="dashboard.html">Dashboard</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <p>✉ &nbsp; Lost&Found@gmail.com</p>
+                <p>☎ &nbsp; +20 000 000 0000</p>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="#" aria-label="Instagram">
+                    <img src="images/insta.png" alt="Instagram">
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <img src="images/2023_Facebook_icon.svg.webp" alt="Facebook">
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <img src="images/1384060.png" alt="YouTube">
+                </a>
+
+                <a href="#" aria-label="LinkedIn">
+                    <img src="images/LinkedIn_icon.svg.webp" alt="LinkedIn">
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Lost &amp; Found. All rights reserved.</p>
+        </div>
+
+    </footer>
 
     <script src="js/shared.js"></script>
     <script src="js/api-read.js"></script>

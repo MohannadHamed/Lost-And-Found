@@ -5,7 +5,44 @@ async function getItems() { //method used to get items from the api and adds the
         const response = await fetch("https://6b0b1df9ad1cde8121149651.mockapi.io/items");
         const items = await response.json();
 
-        items.forEach(item => {
+        const params = new URLSearchParams(window.location.search);
+            const selectedCategory = params.get("category");
+
+            let filteredItems = items;
+
+            if(selectedCategory){
+                filteredItems = [];
+                items.forEach(cat => {
+                    if(cat.category.toLowerCase() === selectedCategory.toLowerCase()){
+                        filteredItems.push(cat);
+                    }
+                });
+            }
+
+            const filterBanner = document.getElementById("filter-banner");
+            const filterText = document.getElementById("filter-text");
+
+            if(selectedCategory && filterBanner && filterText){
+                filterText.textContent = "Filtered by category: " + selectedCategory;
+                filterBanner.style.display = "flex";
+            }
+
+            if(filteredItems.length === 0)
+            {
+                let emptyRow = document.createElement("tr");
+                let emptyCell = document.createElement("td");
+
+                emptyCell.colSpan = 8;
+                emptyCell.textContent = "No items found in this category.";
+                emptyCell.style.textAlign = "center";
+                emptyCell.style.padding = "24px";
+
+                emptyRow.appendChild(emptyCell);
+                tablebody.appendChild(emptyRow);
+                return;
+            }
+
+        filteredItems.forEach(item => {
             let row = document.createElement("tr");
             row.dataset.id = item.id;
             let title = document.createElement("td");
@@ -61,7 +98,9 @@ async function getItems() { //method used to get items from the api and adds the
 
             deleteBtn.addEventListener("click", () =>{ //the delete button event listener 
                 deleteTask(item.id,row);
-            })
+            });
+
+            
         });
 
     } catch (error) {
