@@ -1,6 +1,9 @@
 /* =========================
    1. Reset and base
 ========================= */
+html{
+    scroll-behavior: smooth;
+}
 
 * {
     margin: 0;
@@ -12,6 +15,7 @@ body {
     font-family: "Trebuchet MS", Arial, sans-serif;
     color: #51277F;
     background-color: #F8F0FF;
+    transition: 0.25s;
 }
 
 a {
@@ -623,4 +627,86 @@ ul {
             font-size: 10px;
         }
     }
+}
+
+#scroll-top-btn {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background-color: #7138A5;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(81, 39, 127, 0.35);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.25s;
+    z-index: 999;
+}
+
+#scroll-top-btn.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#scroll-top-btn:hover {
+    background-color: #51277F;
+    transform: translateY(-3px);
+}
+
+.theme-btn {
+    padding: 8px 16px;
+    background-color: #7138A5;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    font-weight: bold;
+    cursor: pointer;
+}
+body.dark {
+    background-color: #160F24;
+    color: #F3E8FF;
+}
+
+body.dark .navbar,
+body.dark .table-container,
+body.dark .form-section {
+    background-color: #241838;
+    border-color: #3B285C;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+    background-color: #2C1E44;
+    color: #F3E8FF;
+    border-color: #3B285C;
+}
+
+body.dark .error-container,
+body.dark .not-found,
+body.dark main {
+    background-color: #160F24;
+    color: #F3E8FF;
+}
+
+body.dark .error-container h1,
+body.dark .error-container h2,
+body.dark .not-found h1,
+body.dark .not-found h2 {
+    color: #F3E8FF;
+}
+
+body.dark .btn-outline,
+body.dark .secondary-btn {
+    background-color: #241838;
+    color: #F3E8FF;
+    border-color: #7138A5;
 }

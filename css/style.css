@@ -1,3 +1,7 @@
+html{
+    scroll-behavior: smooth;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -907,4 +911,117 @@ ul {
 
 #how-it-works{
     scroll-margin-top: 100px;
+}
+
+#scroll-top-btn {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background-color: #7138A5;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(81, 39, 127, 0.35);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.25s;
+    z-index: 999;
+}
+
+#scroll-top-btn.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#scroll-top-btn:hover {
+    background-color: #51277F;
+    transform: translateY(-3px);
+}
+
+.theme-btn {
+    padding: 8px 16px;
+    background-color: #7138A5;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    font-weight: bold;
+    cursor: pointer;
+}
+body.dark {
+    background-color: #160F24;
+    color: #F3E8FF;
+}
+
+body.dark .navbar {
+    background-color: #241838;
+    border-color: #3B285C;
+}
+
+body.dark .nav-links li a {
+    color: #E9D5FF;
+}
+
+body.dark .nav-links a.active {
+    background-color: #3B285C;
+    color: #FFFFFF;
+}
+
+body.dark #greeting,
+body.dark .subtitle,
+body.dark .hero-description {
+    color: #C9AEE8;
+}
+
+body.dark .hero-content h1 {
+    color: #F3E8FF;
+}
+
+body.dark .how-it-works {
+    background-color: #1D132E;
+}
+
+body.dark .categories {
+    background-color: #160F24;
+}
+
+body.dark .about,
+body.dark .footer-container {
+    background-color: #1D132E;
+}
+
+body.dark .how-it-works h2,
+body.dark .categories h2,
+body.dark .about h3 {
+    color: #F3E8FF;
+}
+
+body.dark .categories p,
+body.dark .about p {
+    color: #C9AEE8;
+}
+
+body.dark .step,
+body.dark .category-card {
+    background-color: #241838;
+    color: #F3E8FF;
+}
+
+body.dark .step:hover,
+body.dark .category-card:hover {
+    background-color: #32214D;
+}
+
+body.dark .step h3 {
+    color: #E9D5FF;
+}
+
+body.dark .step p {
+    color: #C9AEE8;
 }

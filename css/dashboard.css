@@ -22,6 +22,11 @@
         border-bottom: 2px solid #cbd5e1;
     }
 
+    td:last-child {
+
+    white-space: nowrap;
+    }   
+
     .badge-lost{
         background-color: #fee2e2;
         color: #991b1b;
@@ -63,6 +68,7 @@
     .delete-btn{
         background-color: #dc2626;
         color: #ffffff;
+        margin-right: 8px;
     }
     .delete-btn:hover{
         background-color: #b91c1c;
