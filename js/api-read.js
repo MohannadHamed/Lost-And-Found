@@ -112,6 +112,10 @@ async function getItems() { //method used to get items from the api and adds the
                 deleteTask(item.id,row);
             });
 
+            editBtn.addEventListener("click", () => {
+                window.location.href = `report.html?id=${item.id}`;
+            });
+
             
         });
 

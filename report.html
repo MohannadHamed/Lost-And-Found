@@ -4,9 +4,63 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Report</title>
+  <link rel="stylesheet" href="css/global.css">
   <link rel="stylesheet" href="css/form.css">
 </head>
 <body>
+  <header class="header">
+        <nav class="navbar">
+
+
+            <div class="logo">
+                <img src="images/Purple_Lost_Found_Illustration_xlarge.png" alt="Lost and Found Logo">
+            </div>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html" class="active">
+                        <img src="images/home.png" alt="Home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <img src="images/how_it_works.png" alt="How it works">
+                        How it works
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#">
+                        <img src="images/categories-icon.png" alt="Categories">
+                        Categories
+                    </a>
+                </li>
+
+                <li>
+                    <a href="dashboard.html">
+                        <img src="images/dashboard.png" alt="Dashboard">
+                        Dashboard
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <div class="nav-actions">
+
+                <a href="login.html" class="login-btn">
+                    <img src="images/profile.png" alt="Login">
+                    Login
+                </a>
+            </div>
+
+        </nav>
+    </header>
+
     <section id="report-form-section" class="form-section" aria-labelledby="form-heading">
   <div class="form-header">
     <h2 id="form-heading">Add New Report</h2>
@@ -21,38 +75,38 @@
         <label for="item-type">Report Type</label>
         <select id="item-type" name="type" required>
           <option value=" " disabled selected>Choose the type</option>
-          <option value="lost">Lost</option>
-          <option value="found">Found</option>
+          <option value="Lost">Lost</option>
+          <option value="Found">Found</option>
         </select>
       </div>
-<br>
+      
       <div class="form-group">
         <label for="item-title">Item Name</label>
         <input type="text" id="item-title" name="title" placeholder="example: Airpods" required>
       </div>
-<br>
+      
       <div class="form-group">
         <label for="item-category">category</label>
         <select id="item-category" name="category" required>
           <option value=" " disabled selected>Choose the category</option>
-          <option value="electronics">Electronics</option>
-          <option value="bags">Bags</option>
-          <option value="id_&_cards">ID & Cards</option>
-          <option value="keys">Keys</option>
-          <option value="other">Other</option>
+          <option value="Electronics">Electronics</option>
+          <option value="Bags">Bags</option>
+          <option value="IDs & Cards">ID & Cards</option>
+          <option value="Keys">Keys</option>
+          <option value="Other">Other</option>
         </select>
       </div>
-<br>
+      
       <div class="form-group">
         <label for="item-location">location</label>
         <input type="text" id="item-location" name="location" placeholder="Location of item" required>
       </div>
-<br>
+      
       <div class="form-group">
         <label for="item-date">Date</label>
         <input type="date" id="item-date" name="date" required>
       </div>
-<br>
+      
     <div class="form-group">
      <label for="status">Status</label>
       <select id="status" name="status">
@@ -61,19 +115,14 @@
       </select>
     </div>
 
-<br>
+    
       <div class="form-group">
         <label for="item-contact">Contact info</label>
         <input type="text" id="item-contact" name="contact" placeholder="Enter your phone number" required>
       </div>
-<br>
-      <div class="form-group form-group-full">
-        <label for="item-notes">Additional Details</label>
-        <textarea id="item-notes" name="notes" rows="2" placeholder=" "></textarea>
 
-      </div>
     </div>
-<br>
+    
     <div class="form-actions">
       <button type="submit" id="submit-btn" class="btn btn-primary">Add Report</button>
     </div>
@@ -81,6 +130,73 @@
   </form>
 </section>
 
+    <footer class="footer">
 
+        <div class="footer-content">
+
+            <div class="footer-logo">
+                <img src="images/Purple_Lost_Found_Illustration_xlarge.png" alt="Lost and Found Logo">
+            </div>
+
+            <div class="footer-description">
+                <p>
+                    Helping people reconnect
+                    <br>
+                    with their belongings. ♡
+                </p>
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <div class="quick-links">
+                    <a href="index.html">Home</a>
+                    <span>•</span>
+                    <a href="#">How it works</a>
+                    <span>•</span>
+                    <a href="#">Categories</a>
+                    <span>•</span>
+                    <a href="dashboard.html">Dashboard</a>
+                </div>
+            </div>
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <p>✉ &nbsp; Lost&Found@gmail.com</p>
+                <p>☎ &nbsp; +20 000 000 0000</p>
+
+            </div>
+
+            <div class="social-icons">
+
+                <a href="#" aria-label="Instagram">
+                    <img src="images/insta.png" alt="Instagram">
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <img src="images/2023_Facebook_icon.svg.webp" alt="Facebook">
+                </a>
+
+                <a href="#" aria-label="YouTube">
+                    <img src="images/1384060.png" alt="YouTube">
+                </a>
+
+                <a href="#" aria-label="LinkedIn">
+                    <img src="images/LinkedIn_icon.svg.webp" alt="LinkedIn">
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Lost &amp; Found. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+<script src="js/api-write.js"></script>
 </body>
 </html>
