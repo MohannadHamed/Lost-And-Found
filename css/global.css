@@ -109,6 +109,165 @@ ul {
    3. Footer (desktop)
 ========================= */
 
+
+
+.nav-icon img {
+    width: 30px;
+    height: 30px;
+    transition: 0.3s;
+}
+
+.nav-icon:hover img {
+    transform: rotate(12deg) scale(1.15);
+}
+
+.menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle img {
+    width: 40px;
+    height: 40px;
+    transition: 0.3s;
+}
+
+.menu-toggle:hover img {
+    transform: scale(1.12);
+}
+
+
+/* 404 */
+
+.not-found {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    min-height: 625px;
+    padding: 5px 3.5% 22px;
+    position: relative;
+    background:
+        radial-gradient(ellipse at 2% 12%, #EBD7FC 0, #EBD7FC 8%, transparent 8.2%),
+        radial-gradient(ellipse at 98% 22%, #EBD7FC 0, #EBD7FC 7%, transparent 7.2%),
+        #F8F0FF;
+}
+
+/* -----------------------------------------*/
+.illustration {
+    display: flex;
+    flex: 1.15;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.illustration-image {
+    display: block;
+    width: 106%;
+    max-width: 980px;
+    height: auto;
+}
+
+/* Error */
+.error-content {
+    flex: 0.85;
+    min-width: 0;
+    padding: 10px 2% 20px;
+    text-align: center;
+}
+
+.error-label {
+    display: inline-block;
+    padding: 12px 45px;
+    color: #51277F;
+    background-color: #E4C3FA;
+    border-radius: 40px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.error-content h1 {
+    margin: 5px 0;
+    color: #51227F;
+    font-size: clamp(110px, 12vw, 180px);
+    font-weight: 900;
+    line-height: 1.08;
+}
+
+.error-content h2 {
+    margin-bottom: 22px;
+    font-size: clamp(25px, 2.8vw, 39px);
+}
+
+.error-content p {
+    margin-bottom: 25px;
+    color: #70409B;
+    font-size: clamp(17px, 1.55vw, 23px);
+    line-height: 1.65;
+}
+
+/* 404 Button */
+
+.error-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.error-buttons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 30px;
+    border-radius: 38px;
+    font-size: 20px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.error-buttons img {
+    width: 34px;
+    height: 34px;
+    transition: 0.3s;
+}
+
+.home-btn {
+    color: white;
+    background-color: #7138A5;
+    box-shadow: 0 4px 9px #D5B6EA;
+}
+
+.dashboard-btn {
+    color: #542A86;
+    background-color: white;
+    border: 2px solid #7138A5;
+}
+
+.error-buttons a:hover {
+    color: white;
+    background-color: #542A86;
+    transform: translateY(-4px);
+}
+
+.error-buttons a:hover img {
+    transform: scale(1.12);
+}
+
+/*---------------------------------------*/
+.footer-container{
+    background-color: #d8d1e6;
+}
+
 .footer {
     position: relative;
     margin-top: auto;
@@ -260,6 +419,73 @@ ul {
     .login-btn {
         font-size: 18px;
     }
+
+    .footer {
+            margin-top: 3px;
+            padding: 0 3% 0;
+            height: auto;
+            padding-top: 0;
+        }
+
+        .footer-content {
+            flex-direction: column;
+            text-align: center;
+            gap: 1px;
+            padding-bottom: 0;
+            gap: 1px;
+            padding-bottom: 0;
+        }
+
+        .footer-logo img {
+            width: 80px;
+            height: 80px;
+            max-width: 100px;
+            position: relative;
+            top: 17px;
+
+        }
+
+        .footer p,
+        .footer a {
+            font-size: 10px;
+            line-height: 1.1;
+            position: relative;
+            left: 8px;
+
+        }
+
+
+        .quick-links span {
+            position: relative;
+            left: 11.4px;
+        }
+
+        .footer h3,
+        .footer h4 {
+            font-size: 9px;
+            margin-bottom: 1px;
+            text-align: center;
+        }
+
+        .social-icons {
+            margin: 4px 0;
+            gap: 4px;
+        }
+
+        .social-icons a {
+            width: 25px;
+            height: 25px;
+        }
+
+        .social-icons img {
+            width: 23px;
+            height: 23px;
+        }
+
+        .copyright {
+            padding-top: 1px;
+            font-size: 10px;
+        }
 }
 
 /* =========================
