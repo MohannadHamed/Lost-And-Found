@@ -1,20 +1,23 @@
-/* 404 */
+/* =========================
+   1. Main 404 section
+========================= */
 
 .not-found {
     display: flex;
     justify-content: space-between;
     align-items: center;
     gap: 15px;
-    min-height: 625px;
-    padding: 5px 3.5% 22px;
-    position: relative;
+    min-height: 560px;
+    padding: 10px 3.5% 22px;
     background:
         radial-gradient(ellipse at 2% 12%, #EBD7FC 0, #EBD7FC 8%, transparent 8.2%),
         radial-gradient(ellipse at 98% 22%, #EBD7FC 0, #EBD7FC 7%, transparent 7.2%),
         #F8F0FF;
 }
 
-/* Illustration */
+/* =========================
+   2. Illustration
+========================= */
 
 .illustration {
     display: flex;
@@ -26,12 +29,14 @@
 
 .illustration-image {
     display: block;
-    width: 106%;
-    max-width: 980px;
+    width: 100%;
+    max-width: 900px;
     height: auto;
 }
 
-/* Error Content */
+/* =========================
+   3. Error text
+========================= */
 
 .error-content {
     flex: 0.85;
@@ -42,77 +47,78 @@
 
 .error-label {
     display: inline-block;
-    padding: 12px 45px;
+    padding: 10px 36px;
     color: #51277F;
     background-color: #E4C3FA;
     border-radius: 40px;
-    font-size: 25px;
+    font-size: 20px;
     font-weight: bold;
 }
 
 .error-content h1 {
     margin: 5px 0;
     color: #51227F;
-    font-size: clamp(110px, 12vw, 180px);
+    font-size: clamp(100px, 11vw, 160px);
     font-weight: 900;
-    line-height: 1.08;
+    line-height: 1.05;
 }
 
 .error-content h2 {
-    margin-bottom: 22px;
-    font-size: clamp(25px, 2.8vw, 39px);
+    margin-bottom: 18px;
+    font-size: clamp(24px, 2.6vw, 34px);
 }
 
 .error-content p {
-    margin-bottom: 25px;
+    margin-bottom: 22px;
     color: #70409B;
-    font-size: clamp(17px, 1.55vw, 23px);
-    line-height: 1.65;
+    font-size: clamp(16px, 1.4vw, 20px);
+    line-height: 1.6;
 }
 
-/* 404 Buttons */
+/* =========================
+   4. Buttons
+========================= */
 
 .error-buttons {
     display: flex;
     align-items: center;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 20px;
+    gap: 16px;
 }
 
 .error-buttons a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
-    padding: 15px 30px;
+    gap: 10px;
+    padding: 13px 26px;
     border-radius: 38px;
-    font-size: 20px;
+    font-size: 18px;
     font-weight: bold;
-    text-decoration: none;
     transition: 0.3s;
 }
 
 .error-buttons img {
-    width: 34px;
-    height: 34px;
+    width: 28px;
+    height: 28px;
     transition: 0.3s;
 }
 
 .home-btn {
-    color: white;
+    color: #FFFFFF;
     background-color: #7138A5;
     box-shadow: 0 4px 9px #D5B6EA;
 }
 
 .dashboard-btn {
     color: #542A86;
-    background-color: white;
+    background-color: #FFFFFF;
     border: 2px solid #7138A5;
 }
 
 .error-buttons a:hover {
-    color: white;
+    color: #FFFFFF;
     background-color: #542A86;
     transform: translateY(-4px);
 }
@@ -121,34 +127,37 @@
     transform: scale(1.12);
 }
 
-/* Responsive Design */
+/* =========================
+   5. Tablet and iPad
+========================= */
 
 @media (max-width: 1100px) {
 
     .not-found {
-        padding-right: 2%;
         padding-left: 2%;
+        padding-right: 2%;
     }
 
-    .error-content h2 {
-        white-space: normal;
+    .error-buttons a {
+        font-size: 16px;
     }
 }
+
+/* =========================
+   6. Phone
+========================= */
 
 @media (max-width: 700px) {
 
     .not-found {
         flex-direction: column;
-        gap: 0;
-        padding: 15px 4% 45px;
+        gap: 10px;
+        min-height: auto;
+        padding: 10px 4% 30px;
     }
 
     .illustration,
     .error-content {
-        width: 100%;
-    }
-
-    .illustration-image {
         width: 100%;
     }
 
@@ -157,7 +166,7 @@
     }
 
     .error-content h1 {
-        font-size: 105px;
+        font-size: 100px;
     }
 
     .error-content h2 {
@@ -174,5 +183,10 @@
 
     .error-buttons {
         flex-direction: column;
+        width: 100%;
+    }
+
+    .error-buttons a {
+        width: 100%;
     }
 }
