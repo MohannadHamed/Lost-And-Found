@@ -63,7 +63,7 @@
 .form-group input::placeholder,
 .form-group textarea::placeholder {
   text-align: start;
-
+}
   .form-group input:focus,
   .form-group select:focus,
   .form-group textarea:focus {
@@ -95,34 +95,4 @@
     font-weight: bold;
     cursor: pointer;
     box-shadow: 0 4px 12px #D5B6EA;
-    transition: 0.25s;
   }
-
-<<<<<<< HEAD
-
-=======
-  .form-actions button:hover {
-    background-color: #542A86;
-    transform: translateY(-2px);
-  }
-
-  @media (max-width: 700px) {
-    .form-section {
-      margin: 18px 3% 36px;
-      padding: 22px 18px;
-    }
-
-    .form-grid {
-      grid-template-columns: 1fr;
-    }
-  }
-
-  html[lang="ar"] body,
-  html[lang="ar"] .form-group input,
-  html[lang="ar"] .form-group select,
-  html[lang="ar"] .form-group textarea,
-  html[lang="ar"] .form-actions button {
-    font-family: Tahoma, Arial, sans-serif;
-  }
-}
->>>>>>> d8c2f10 (last update 2 language)
