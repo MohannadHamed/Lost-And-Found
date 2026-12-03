@@ -673,6 +673,7 @@ ul {
 body.dark {
     background-color: #160F24;
     color: #F3E8FF;
+    color-scheme: dark;
 }
 
 body.dark .navbar,
@@ -709,4 +710,24 @@ body.dark .secondary-btn {
     background-color: #241838;
     color: #F3E8FF;
     border-color: #7138A5;
+}
+
+body.dark .nav-links li a {
+    color: #E9D5FF;
+}
+
+body.dark .nav-links a.active {
+    background-color: #3B285C;
+    color: #FFFFFF;
+}
+
+body.dark .form-group input,
+body.dark .form-group input:focus,
+body.dark .form-group input:-webkit-autofill,
+body.dark .form-group input:-webkit-autofill:hover,
+body.dark .form-group input:-webkit-autofill:focus {
+  background-color: #2C1E44 !important;
+  -webkit-box-shadow: 0 0 0 1000px #2C1E44 inset !important;
+  -webkit-text-fill-color: #F3E8FF !important;
+  color: #F3E8FF !important;
 }
