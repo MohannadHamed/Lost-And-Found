@@ -1,127 +1,146 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Report</title>
-  <link rel="stylesheet" href="css/global.css">
-  <link rel="stylesheet" href="css/form.css">
-</head>
-<body>
-  <header class="header">
-        <nav class="navbar">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/form.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
 
             <div class="logo">
                 <img src="images/Purple_Lost_Found_Illustration_xlarge.png" alt="Lost and Found Logo">
             </div>
-
 
             <ul class="nav-links">
 
                 <li>
                     <a href="index.html">
                         <img src="images/home.png" alt="Home">
-                        Home
+                        <span data-i18n="home">Home</span>
                     </a>
                 </li>
 
                 <li>
                     <a href="index.html#how-it-works">
                         <img src="images/how_it_works.png" alt="How it works">
-                        How it works
+                        <span data-i18n="howItWorks">How it works</span>
                     </a>
                 </li>
 
                 <li>
                     <a href="index.html#categories">
                         <img src="images/categories-icon.png" alt="Categories">
-                        Categories
+                        <span data-i18n="categories">Categories</span>
                     </a>
                 </li>
 
                 <li>
                     <a href="dashboard.html">
                         <img src="images/dashboard.png" alt="Dashboard">
-                        Dashboard
+                        <span data-i18n="dashboard">Dashboard</span>
                     </a>
                 </li>
 
             </ul>
 
+<<<<<<< HEAD
 
             <button id="theme-toggle" class="theme-btn">Dark Mode</button>
+=======
+            <div class="nav-actions">
+
+                <label class="lang-select">
+                    <img src="images/languages.png" alt="" class="lang-icon">
+                    <select aria-label="Language">
+                        <option value="en">English</option>
+                        <option value="ar">العربية</option>
+                    </select>
+
+            </div>
+
+>>>>>>> d8c2f10 (last update 2 language)
         </nav>
     </header>
 
     <section id="report-form-section" class="form-section" aria-labelledby="form-heading">
-  <div class="form-header">
-    <h2 id="form-heading">Add New Report</h2>
-    <p id="form-subtitle">Enter the details of lost or found item </p>
-  </div>
 
-  <form id="item-form" novalidate>
-    <input type="hidden" id="edit-item-id" name="id">
+        <div class="form-header">
+            <h2 id="form-heading" data-i18n="formTitle">Add New Report</h2>
+            <p id="form-subtitle" data-i18n="formSubtitle">Enter the details of lost or found item</p>
+        </div>
 
-    <div class="form-grid">
-      <div class="form-group">
-        <label for="item-type">Report Type</label>
-        <select id="item-type" name="type" required>
-          <option value=" " disabled selected>Choose the type</option>
-          <option value="Lost">Lost</option>
-          <option value="Found">Found</option>
-        </select>
-      </div>
-      
-      <div class="form-group">
-        <label for="item-title">Item Name</label>
-        <input type="text" id="item-title" name="title" placeholder="example: Airpods" required>
-      </div>
-      
-      <div class="form-group">
-        <label for="item-category">category</label>
-        <select id="item-category" name="category" required>
-          <option value=" " disabled selected>Choose the category</option>
-          <option value="Electronics">Electronics</option>
-          <option value="Bags">Bags</option>
-          <option value="IDs & Cards">ID & Cards</option>
-          <option value="Keys">Keys</option>
-          <option value="Other">Other</option>
-        </select>
-      </div>
-      
-      <div class="form-group">
-        <label for="item-location">location</label>
-        <input type="text" id="item-location" name="location" placeholder="Location of item" required>
-      </div>
-      
-      <div class="form-group">
-        <label for="item-date">Date</label>
-        <input type="date" id="item-date" name="date" required>
-      </div>
-      
-    <div class="form-group">
-     <label for="status">Status</label>
-      <select id="status" name="status">
-     <option value="Open" selected>Open</option>
-     <option value="Closed">Closed</option>
-      </select>
-    </div>
+        <form id="item-form" novalidate>
+            <input type="hidden" id="edit-item-id" name="id">
 
-    
-      <div class="form-group">
-        <label for="item-contact">Contact info</label>
-        <input type="text" id="item-contact" name="contact" placeholder="Enter your phone number" required>
-      </div>
+            <div class="form-grid">
 
-    </div>
-    
-    <div class="form-actions">
-      <button type="submit" id="submit-btn" class="btn btn-primary">Add Report</button>
-    </div>
+                <div class="form-group">
+                    <label for="item-type" data-i18n="reportType">Report Type</label>
+                    <select id="item-type" name="type" required>
+                        <option value=" " disabled selected data-i18n="chooseType">Choose the type</option>
+                        <option value="Lost" data-i18n="lost">Lost</option>
+                        <option value="Found" data-i18n="found">Found</option>
+                    </select>
+                </div>
 
-  </form>
-</section>
+                <div class="form-group">
+                    <label for="item-title" data-i18n="itemName">Item Name</label>
+                    <input type="text" id="item-title" name="title" placeholder="example: Airpods"
+                        data-i18n-placeholder="itemNamePlaceholder" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="item-category" data-i18n="category">Category</label>
+                    <select id="item-category" name="category" required>
+                        <option value=" " disabled selected data-i18n="chooseCategory">Choose the category</option>
+                        <option value="Electronics" data-i18n="electronics">Electronics</option>
+                        <option value="Bags" data-i18n="bags">Bags</option>
+                        <option value="IDs & Cards" data-i18n="idsCards">ID & Cards</option>
+                        <option value="Keys" data-i18n="keys">Keys</option>
+                        <option value="Other" data-i18n="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="item-location" data-i18n="location">Location</label>
+                    <input type="text" id="item-location" name="location" placeholder="Location of item"
+                        data-i18n-placeholder="locationPlaceholder" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="item-date" data-i18n="date">Date</label>
+                    <input type="date" id="item-date" name="date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="status" data-i18n="status">Status</label>
+                    <select id="status" name="status">
+                        <option value="Open" selected data-i18n="open">Open</option>
+                        <option value="Closed" data-i18n="closed">Closed</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="item-contact" data-i18n="contactInfo">Contact info</label>
+                    <input type="text" id="item-contact" name="contact" placeholder="Enter your phone number"
+                        data-i18n-placeholder="contactPlaceholder" required>
+                </div>
+
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" id="submit-btn" class="btn btn-primary" data-i18n="addReport">Add Report</button>
+            </div>
+
+        </form>
+    </section>
 
     <footer class="footer">
 
@@ -132,30 +151,28 @@
             </div>
 
             <div class="footer-description">
-                <p>
-                    Helping people reconnect
-                    <br>
-                    with their belongings. ♡
-                </p>
+                <p data-i18n="helping">Helping people reconnect with their belongings. ♡</p>
             </div>
 
             <div class="footer-links">
 
-                <h3>Quick Links</h3>
+                <h3 data-i18n="quickLinks">Quick Links</h3>
 
                 <div class="quick-links">
-                    <a href="index.html">Home</a>
                     <span>•</span>
-                    <a href="#">How it works</a>
+                    <a href="index.html" data-i18n="home">Home</a>
                     <span>•</span>
-                    <a href="#">Categories</a>
+                    <a href="#" data-i18n="howItWorks">How it works</a>
                     <span>•</span>
-                    <a href="dashboard.html">Dashboard</a>
+                    <a href="#" data-i18n="categories">Categories</a>
+                    <span>•</span>
+                    <a href="dashboard.html" data-i18n="dashboard">Dashboard</a>
                 </div>
             </div>
+
             <div class="footer-contact">
 
-                <h3>Contact</h3>
+                <h3 data-i18n="contactTitle">Contact</h3>
 
                 <p>✉ &nbsp; Lost&Found@gmail.com</p>
                 <p>☎ &nbsp; +20 000 000 0000</p>
@@ -185,11 +202,19 @@
         </div>
 
         <div class="copyright">
-            <p>© 2026 Lost &amp; Found. All rights reserved.</p>
+            <p data-i18n="copyright">© 2026 Lost &amp; Found. All rights reserved.</p>
         </div>
 
     </footer>
+<<<<<<< HEAD
 <script src="js/shared.js"></script>
 <script src="js/api-write.js"></script>
+=======
+
+    <script src="js/shared.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/api-write.js"></script>
+>>>>>>> d8c2f10 (last update 2 language)
 </body>
+
 </html>

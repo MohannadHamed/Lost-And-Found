@@ -68,6 +68,14 @@ ul {
     object-fit: contain;
 }
 
+/* RTL: الخط يبقى على الشمال في العربي */
+[dir="rtl"] .logo {
+    padding-right: 0;
+    padding-left: 18px;
+    border-right: none;
+    border-left: 2px solid #A66AE0;
+}
+
 /* Links */
 .nav-links {
     display: flex;
@@ -107,7 +115,6 @@ ul {
 .nav-links a.highlight {
     color: #A66AE0;
 }
-
 
 /* =========================
    3. Footer (desktop)
@@ -558,75 +565,14 @@ ul {
         height: 26px;
     }
 
-    @media (max-width: 700px) {
-
-        .footer {
-            margin-top: 3px;
-            padding: 0 3% 0;
-            height: auto;
-            padding-top: 0;
-        }
-
-        .footer-content {
-            flex-direction: column;
-            text-align: center;
-            gap: 1px;
-            padding-bottom: 0;
-            gap: 1px;
-            padding-bottom: 0;
-        }
-
-        .footer-logo img {
-            width: 80px;
-            height: 80px;
-            max-width: 100px;
-            position: relative;
-            top: 17px;
-
-        }
-
-        .footer p,
-        .footer a {
-            font-size: 10px;
-            line-height: 1.1;
-            position: relative;
-            left: 8px;
-
-        }
-
-
-        .quick-links span {
-            position: relative;
-            left: 11.4px;
-        }
-
-        .footer h3,
-        .footer h4 {
-            font-size: 9px;
-            margin-bottom: 1px;
-            text-align: center;
-        }
-
-        .social-icons {
-            margin: 4px 0;
-            gap: 4px;
-        }
-
-        .social-icons a {
-            width: 25px;
-            height: 25px;
-        }
-
-        .social-icons img {
-            width: 23px;
-            height: 23px;
-        }
-
-        .copyright {
-            padding-top: 1px;
-            font-size: 10px;
-        }
+    /* Footer (phone) */
+    .footer {
+        margin-top: 3px;
+        padding: 0 3% 0;
+        height: auto;
+        padding-top: 0;
     }
+<<<<<<< HEAD
 }
 
 #scroll-top-btn {
@@ -730,4 +676,109 @@ body.dark .form-group input:-webkit-autofill:focus {
   -webkit-box-shadow: 0 0 0 1000px #2C1E44 inset !important;
   -webkit-text-fill-color: #F3E8FF !important;
   color: #F3E8FF !important;
+=======
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1px;
+        padding-bottom: 0;
+    }
+
+    .footer-logo img {
+        width: 80px;
+        height: 80px;
+        max-width: 100px;
+        position: relative;
+        top: 17px;
+    }
+
+    .footer p,
+    .footer a {
+        font-size: 10px;
+        line-height: 1.1;
+        position: relative;
+        left: 8px;
+    }
+
+    .quick-links span {
+        position: relative;
+        left: 11.4px;
+    }
+
+    .footer h3,
+    .footer h4 {
+        font-size: 9px;
+        margin-bottom: 1px;
+        text-align: center;
+    }
+
+    .social-icons {
+        margin: 4px 0;
+        gap: 4px;
+    }
+
+    .social-icons a {
+        width: 25px;
+        height: 25px;
+    }
+
+    .social-icons img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .copyright {
+        padding-top: 1px;
+        font-size: 10px;
+    }
+}
+
+/* =========================
+   6. Language 
+========================= */
+
+.lang-select {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.lang-select:hover .lang-icon {
+    transform: scale(1.1);
+}
+
+.lang-select .lang-icon {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 30;
+    transition: 0.4s;
+}
+
+
+.lang-select select {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.lang-select select option {
+    color: #51277F;
+    background-color: #FFFFFF;
+>>>>>>> d8c2f10 (last update 2 language)
 }

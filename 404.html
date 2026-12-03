@@ -26,33 +26,46 @@
                 <li>
                     <a href="index.html" class="active">
                         <img src="images/home.png" alt="Home">
-                        Home
+                        <span data-i18n="home">Home</span>
+
                     </a>
                 </li>
 
                 <li>
                     <a href="#">
                         <img src="images/how_it_works.png" alt="How it works">
-                        How it works
+                        <span data-i18n="howItWorks">How it works</span>
+
+
                     </a>
                 </li>
 
                 <li>
                     <a href="#">
                         <img src="images/categories-icon.png" alt="Categories">
-                        Categories
+                        <span data-i18n="categories">Categories</span>
+
                     </a>
                 </li>
 
                 <li>
                     <a href="dashboard.html">
                         <img src="images/dashboard.png" alt="Dashboard">
-                        Dashboard
+                        <span data-i18n="dashboard">Dashboard</span>
+
                     </a>
                 </li>
 
             </ul>
+            <div class="nav-actions">
 
+                <label class="lang-select">
+                    <img src="images/languages.png" alt="" class="lang-icon">
+                    <select aria-label="Language">
+                        <option value="en">English</option>
+                        <option value="ar">العربية</option>
+                    </select>
+                </label>
             </div>
             
             <button id="theme-toggle" class="theme-btn">Dark Mode</button>
@@ -70,28 +83,30 @@
         <!-- Text side -->
         <section class="error-content">
 
-            <span class="error-label">ERROR 404</span>
+            <span class="error-label" data-i18n="errorLabel">ERROR 404</span>
 
             <h1>404</h1>
 
-            <h2>Oops! This page got lost.</h2>
 
-            <p>
-                We searched everywhere, but the page
-                <br>
-                you’re looking for doesn’t exist or has moved.
-            </p>
+            <h2 data-i18n="oops">Oops! This page got lost.</h2>
+
+
+            <p data-i18n="notFoundText">We searched everywhere, but the page you're looking for doesn't exist or has
+                moved.</p>
+
+
 
             <div class="error-buttons">
 
                 <a href="index.html" class="home-btn">
                     <img src="images/back_to_home.png" alt="Home">
-                    <span>Back to Home</span>
+                    <span data-i18n="backHome">Back to Home</span>
+
                 </a>
 
                 <a href="dashboard.html" class="dashboard-btn">
                     <img src="images/go_to_dashboard.png" alt="Dashboard">
-                    <span>Go to Dashboard</span>
+                    <span data-i18n="goDashboard">Go to Dashboard</span>
                 </a>
 
             </div>
@@ -110,33 +125,28 @@
             </div>
 
             <div class="footer-description">
-                <p>
-                    Helping people reconnect
-                    <br>
-                    with their belongings. ♡
-                </p>
+                <p data-i18n="helping">Helping people reconnect with their belongings. ♡</p>
             </div>
 
             <div class="footer-links">
+                <h3 data-i18n="quickLinks">Quick Links</h3>
 
-                <h3>Quick Links</h3>
 
                 <div class="quick-links">
                     <span>•</span>
-                    <a href="index.html">Home</a>
+                    <a href="index.html" data-i18n="home">Home</a>
                     <span>•</span>
-                    <a href="#">How it works</a>
+                    <a href="#" data-i18n="howItWorks">How it works</a>
                     <span>•</span>
-                    <a href="#">Categories</a>
+                    <a href="#" data-i18n="categories">Categories</a>
                     <span>•</span>
-                    <a href="dashboard.html">Dashboard</a>
-
+                    <a href="dashboard.html" data-i18n="dashboard">Dashboard</a>
 
                 </div>
             </div>
             <div class="footer-contact">
 
-                <h3>Contact</h3>
+                <h3 data-i18n="contactTitle">Contact</h3>
 
                 <p>✉ &nbsp; Lost&Found@gmail.com</p>
                 <p>☎ &nbsp; +20 000 000 0000</p>
@@ -172,6 +182,7 @@
     </footer>
 
     <script src="js/shared.js"></script>
+    <script src="js/language.js"></script>
 
 </body>
 
