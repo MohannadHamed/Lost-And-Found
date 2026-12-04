@@ -40,8 +40,8 @@ if (isDark) {
     document.body.classList.add("dark");
     if (themeBtn) themeBtn.textContent = "Light Mode";
 }
-
-themeBtn.addEventListener("click", function () {
+if(themeBtn)
+{themeBtn.addEventListener("click", function () {
     isDark = !isDark;
     document.body.classList.toggle("dark", isDark);
 
@@ -53,3 +53,4 @@ themeBtn.addEventListener("click", function () {
         themeBtn.textContent = "Dark Mode";
         }
 });
+}
