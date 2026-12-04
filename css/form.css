@@ -75,44 +75,6 @@ html[lang="ar"] .form-actions button {
   direction: ltr;
 }
 
-<<<<<<< HEAD
-.form-group input::placeholder,
-.form-group textarea::placeholder {
-  text-align: start;
-}
-  .form-group input:focus,
-  .form-group select:focus,
-  .form-group textarea:focus {
-    outline: none;
-    border-color: #7138A5;
-    background-color: #ffffff;
-    box-shadow: 0 0 0 3px rgba(133, 56, 165, 0.15);
-  }
-
-  textarea {
-    height: 70px;
-    resize: vertical;
-  }
-
-  .form-actions {
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: 22px;
-  }
-
-  .form-actions button {
-    padding: 11px 28px;
-    color: #ffffff;
-    background-color: #7138A5;
-    border: none;
-    border-radius: 999px;
-    font-family: inherit;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 4px 12px #D5B6EA;
-  }
-=======
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
@@ -163,4 +125,3 @@ textarea {
     grid-template-columns: 1fr;
   }
 }
->>>>>>> 3dce4f8 (last update 3)

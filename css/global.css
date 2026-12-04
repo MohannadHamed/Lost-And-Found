@@ -717,11 +717,7 @@ body.dark .form-group input:-webkit-autofill:focus {
 }
 
 /* =========================
-<<<<<<< HEAD
-6. Language 
-=======
-   6. Language
->>>>>>> 3dce4f8 (last update 3)
+6.language
 ========================= */
 
 .lang-select {
@@ -764,120 +760,123 @@ body.dark .form-group input:-webkit-autofill:focus {
 .lang-select select option {
     color: #51277F;
     background-color: #FFFFFF;
-<<<<<<< HEAD
-}
-
-/* =========================
-7. Scroll to Top & Dark Mode
+    /* =========================
+   7. Scroll to Top & Dark Mode
 ========================= */
 
-#scroll-top-btn {
-    position: fixed;
-    bottom: 28px;
-    right: 28px;
-    width: 46px;
-    height: 46px;
-    border: none;
-    border-radius: 50%;
-    background-color: #7138A5;
-    color: #ffffff;
-    font-size: 20px;
-    font-weight: bold;
-    cursor: pointer;
-    box-shadow: 0 4px 14px rgba(81, 39, 127, 0.35);
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(10px);
-    transition: 0.25s;
-    z-index: 999;
-}
+    #scroll-top-btn {
+        position: fixed;
+        bottom: 28px;
+        right: 28px;
+        width: 46px;
+        height: 46px;
+        border: none;
+        border-radius: 50%;
+        background-color: #7138A5;
+        color: #ffffff;
+        font-size: 20px;
+        font-weight: bold;
+        cursor: pointer;
+        box-shadow: 0 4px 14px rgba(81, 39, 127, 0.35);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(10px);
+        transition: 0.25s;
+        z-index: 999;
+    }
 
-#scroll-top-btn.show {
-    opacity: 1;
-    visibility: visible;
-    transform: translateY(0);
-}
+    #scroll-top-btn.show {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+    }
 
-#scroll-top-btn:hover {
-    background-color: #51277F;
-    transform: translateY(-3px);
-}
+    #scroll-top-btn:hover {
+        background-color: #51277F;
+        transform: translateY(-3px);
+    }
 
-.theme-btn {
-    padding: 8px 16px;
-    background-color: #7138A5;
-    color: #ffffff;
-    border: none;
-    border-radius: 999px;
-    font-weight: bold;
-    cursor: pointer;
-}
+    .theme-btn {
+        padding: 12px 24px;
+        background-color: #7138A5;
+        color: #ffffff;
+        border: none;
+        border-radius: 999px;
+        font-size: 17px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
 
-body.dark {
-    background-color: #160F24;
-    color: #F3E8FF;
-    color-scheme: dark;
-}
+    .theme-btn:hover {
+        transform: translateY(-3px) scale(1.05);
+        background-color: #542A86;
+    }
 
-body.dark .navbar,
-body.dark .table-container,
-body.dark .form-section {
-    background-color: #241838;
-    border-color: #3B285C;
-}
+    body.dark {
+        background-color: #160F24;
+        color: #F3E8FF;
+        color-scheme: dark;
+    }
 
-body.dark input,
-body.dark select,
-body.dark textarea {
-    background-color: #2C1E44;
-    color: #F3E8FF;
-    border-color: #3B285C;
-}
+    body.dark .navbar,
+    body.dark .table-container,
+    body.dark .form-section {
+        background-color: #241838;
+        border-color: #3B285C;
+    }
 
-body.dark .error-container,
-body.dark .not-found,
-body.dark main {
-    background-color: #160F24;
-    color: #F3E8FF;
-}
+    body.dark input,
+    body.dark select,
+    body.dark textarea {
+        background-color: #2C1E44;
+        color: #F3E8FF;
+        border-color: #3B285C;
+    }
 
-body.dark .error-container h1,
-body.dark .error-container h2,
-body.dark .not-found h1,
-body.dark .not-found h2 {
-    color: #F3E8FF;
-}
+    body.dark .error-container,
+    body.dark .not-found,
+    body.dark main {
+        background-color: #160F24;
+        color: #F3E8FF;
+    }
 
-body.dark .btn-outline,
-body.dark .secondary-btn {
-    background-color: #241838;
-    color: #F3E8FF;
-    border-color: #7138A5;
-}
+    body.dark .error-container h1,
+    body.dark .error-container h2,
+    body.dark .not-found h1,
+    body.dark .not-found h2 {
+        color: #F3E8FF;
+    }
 
-body.dark .nav-links li a {
-    color: #E9D5FF;
-}
+    body.dark .btn-outline,
+    body.dark .secondary-btn {
+        background-color: #241838;
+        color: #F3E8FF;
+        border-color: #7138A5;
+    }
 
-body.dark .nav-links a.active {
-    background-color: #3B285C;
-    color: #FFFFFF;
-}
+    body.dark .nav-links li a {
+        color: #E9D5FF;
+    }
 
-body.dark .form-group input,
-body.dark .form-group input:focus,
-body.dark .form-group input:-webkit-autofill,
-body.dark .form-group input:-webkit-autofill:hover,
-body.dark .form-group input:-webkit-autofill:focus {
-    background-color: #2C1E44 !important;
-    -webkit-box-shadow: 0 0 0 1000px #2C1E44 inset !important;
-    -webkit-text-fill-color: #F3E8FF !important;
-    color: #F3E8FF !important;
-}
+    body.dark .nav-links a.active {
+        background-color: #3B285C;
+        color: #FFFFFF;
+    }
 
-body.dark .lang-select select option {
-    color: #F3E8FF;
-    background-color: #241838;
-=======
->>>>>>> 3dce4f8 (last update 3)
+    body.dark .form-group input,
+    body.dark .form-group input:focus,
+    body.dark .form-group input:-webkit-autofill,
+    body.dark .form-group input:-webkit-autofill:hover,
+    body.dark .form-group input:-webkit-autofill:focus {
+        background-color: #2C1E44 !important;
+        -webkit-box-shadow: 0 0 0 1000px #2C1E44 inset !important;
+        -webkit-text-fill-color: #F3E8FF !important;
+        color: #F3E8FF !important;
+    }
+
+    body.dark .lang-select select option {
+        color: #F3E8FF;
+        background-color: #241838;
+    }
 }
