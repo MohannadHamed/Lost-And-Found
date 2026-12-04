@@ -1,4 +1,4 @@
-html{
+html {
     scroll-behavior: smooth;
 }
 
@@ -35,13 +35,19 @@ body {
     border-right: 2px solid #A66AE0;
 }
 
-
-
 .logo img {
     width: 130px;
     height: auto;
     max-height: 64px;
     object-fit: contain;
+}
+
+/* RTL: الخط يبقى على الشمال في العربي */
+[dir="rtl"] .logo {
+    padding-right: 0;
+    padding-left: 18px;
+    border-right: none;
+    border-left: 2px solid #A66AE0;
 }
 
 a {
@@ -63,7 +69,7 @@ ul {
     padding: 15px 30px;
 }
 
- .nav-links {
+.nav-links {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -102,7 +108,12 @@ ul {
     color: #A66AE0;
 }
 
-
+/* زرار اللغة والدارك مود جنب بعض */
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
 
 .hero-content {
     transform: translateY(-10px);
@@ -281,7 +292,7 @@ ul {
     color: #1c0c38;
 }
 
-.footer-container{
+.footer-container {
     background-color: #d8d1e6;
 }
 
@@ -301,7 +312,6 @@ ul {
     gap: 22px;
     padding-bottom: 26px;
 }
-
 
 .footer-logo {
     display: flex;
@@ -326,8 +336,6 @@ ul {
     line-height: 1.15;
 }
 
-
-
 .footer-description {
     min-width: 225px;
     padding: 8px 28px;
@@ -339,7 +347,6 @@ ul {
     font-size: 16px;
     line-height: 1.7;
 }
-
 
 .footer-links {
     flex: 1;
@@ -371,8 +378,6 @@ ul {
     color: #DDBBFA;
 }
 
-
-
 .footer-contact {
     padding: 8px 25px;
     border-left: 1px solid #C99BEB;
@@ -382,8 +387,6 @@ ul {
     margin-bottom: 8px;
     font-size: 14px;
 }
-
-
 
 .social-icons {
     display: flex;
@@ -419,7 +422,6 @@ ul {
     transform: scale(1.15) rotate(8deg);
 }
 
-
 .copyright {
     padding-top: 13px;
     border-top: 1px solid #B78AD6;
@@ -427,8 +429,7 @@ ul {
     text-align: center;
 }
 
-
-/* Tabletb Responsive style */
+/* Tablet Responsive style */
 
 @media(max-width: 992px) {
 
@@ -474,7 +475,7 @@ ul {
         height: 26px;
     }
 
-    /*Hero Section*/
+    /* Hero Section */
     .hero {
         flex-direction: column;
         padding: 40px 5%;
@@ -512,7 +513,7 @@ ul {
         object-fit: contain;
     }
 
-    /*How it works*/
+    /* How it works */
     .how-it-works {
         padding: 60px 20px;
     }
@@ -597,75 +598,68 @@ ul {
         line-height: 1.6;
     }
 
-        .footer {
-            margin-top: 3px;
-            padding: 0 3% 0;
-            height: auto;
-            padding-top: 0;
-        }
+    .footer {
+        margin-top: 3px;
+        padding: 0 3% 0;
+        height: auto;
+        padding-top: 0;
+    }
 
-        .footer-content {
-            flex-direction: column;
-            text-align: center;
-            gap: 1px;
-            padding-bottom: 0;
-            gap: 1px;
-            padding-bottom: 0;
-        }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1px;
+        padding-bottom: 0;
+    }
 
-        .footer-logo img {
-            width: 80px;
-            height: 80px;
-            max-width: 100px;
-            position: relative;
-            top: 17px;
+    .footer-logo img {
+        width: 90px;
+        height: 90px;
+        max-width: 100px;
+        position: relative;
+        top: 17px;
+    }
 
-        }
+    .footer p,
+    .footer a {
+        font-size: 10px;
+        line-height: 1.1;
+        position: relative;
+        left: 8px;
+    }
 
-        .footer p,
-        .footer a {
-            font-size: 10px;
-            line-height: 1.1;
-            position: relative;
-            left: 8px;
+    .quick-links span {
+        position: relative;
+        left: 11.4px;
+    }
 
-        }
+    .footer h3,
+    .footer h4 {
+        font-size: 9px;
+        margin-bottom: 1px;
+        text-align: center;
+    }
 
+    .social-icons {
+        margin: 4px 0;
+        gap: 4px;
+    }
 
-        .quick-links span {
-            position: relative;
-            left: 11.4px;
-        }
+    .social-icons a {
+        width: 25px;
+        height: 25px;
+    }
 
-        .footer h3,
-        .footer h4 {
-            font-size: 9px;
-            margin-bottom: 1px;
-            text-align: center;
-        }
+    .social-icons img {
+        width: 23px;
+        height: 23px;
+    }
 
-        .social-icons {
-            margin: 4px 0;
-            gap: 4px;
-        }
-
-        .social-icons a {
-            width: 25px;
-            height: 25px;
-        }
-
-        .social-icons img {
-            width: 23px;
-            height: 23px;
-        }
-
-        .copyright {
-            padding-top: 1px;
-            font-size: 10px;
-        }
-    
-
-} 
+    .copyright {
+        padding-top: 1px;
+        font-size: 10px;
+    }
+}
 
 /* Mobile Responsive style */
 
@@ -698,7 +692,7 @@ ul {
         padding: 10px 18px;
     }
 
-    /*Hero Section*/
+    /* Hero Section */
     .hero {
         flex-direction: column;
         padding: 35px 20px;
@@ -791,7 +785,7 @@ ul {
         height: 85px;
     }
 
-    /*About*/
+    /* About */
     .about {
         padding: 45px 25px;
     }
@@ -806,88 +800,83 @@ ul {
     }
 
     .footer {
-            margin-top: 3px;
-            padding: 0 3% 0;
-            height: auto;
-            padding-top: 0;
-        }
+        margin-top: 3px;
+        padding: 0 3% 0;
+        height: auto;
+        padding-top: 0;
+    }
 
-        .footer-content {
-            flex-direction: column;
-            text-align: center;
-            gap: 1px;
-            padding-bottom: 0;
-            gap: 1px;
-            padding-bottom: 0;
-        }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1px;
+        padding-bottom: 0;
+    }
 
-        .footer-logo img {
-            width: 80px;
-            height: 80px;
-            max-width: 100px;
-            position: relative;
-            top: 17px;
+    .footer-logo img {
+        width: 80px;
+        height: 80px;
+        max-width: 100px;
+        position: relative;
+        top: 17px;
+    }
 
-        }
+    .footer p,
+    .footer a {
+        font-size: 10px;
+        line-height: 1.1;
+        position: relative;
+        left: 8px;
+    }
 
-        .footer p,
-        .footer a {
-            font-size: 10px;
-            line-height: 1.1;
-            position: relative;
-            left: 8px;
+    .quick-links span {
+        position: relative;
+        left: 11.4px;
+    }
 
-        }
+    .footer h3,
+    .footer h4 {
+        font-size: 9px;
+        margin-bottom: 1px;
+        text-align: center;
+    }
 
+    .social-icons {
+        margin: 4px 0;
+        gap: 4px;
+    }
 
-        .quick-links span {
-            position: relative;
-            left: 11.4px;
-        }
+    .social-icons a {
+        width: 25px;
+        height: 25px;
+    }
 
-        .footer h3,
-        .footer h4 {
-            font-size: 9px;
-            margin-bottom: 1px;
-            text-align: center;
-        }
+    .social-icons img {
+        width: 23px;
+        height: 23px;
+    }
 
-        .social-icons {
-            margin: 4px 0;
-            gap: 4px;
-        }
-
-        .social-icons a {
-            width: 25px;
-            height: 25px;
-        }
-
-        .social-icons img {
-            width: 23px;
-            height: 23px;
-        }
-
-        .copyright {
-            padding-top: 1px;
-            font-size: 10px;
-        }
-    
+    .copyright {
+        padding-top: 1px;
+        font-size: 10px;
+    }
 }
 
-/* Reveal on scroll animation*/
-.reveal{
+/* Reveal on scroll animation */
+.reveal {
     opacity: 0;
     transform: translateY(30px);
     transition: all 0.8s ease;
 }
 
-.reveal.active{
+.reveal.active {
     opacity: 1;
     transform: translateY(0);
 }
 
 @import url('https://fonts.googleapis.com/css2?family=Righteous&display=swap');
-#greeting{
+
+#greeting {
     font-size: 18px;
     font-weight: 600;
     color: #6c67a3;
@@ -897,19 +886,19 @@ ul {
     white-space: pre-line;
 }
 
-.category-card.reveal.active:hover{
+.category-card.reveal.active:hover {
     transform: translateY(-8px);
 }
 
-.step.reveal.active:hover{
+.step.reveal.active:hover {
     transform: translateY(-8px);
 }
 
-#categories{
+#categories {
     scroll-margin-top: 100px;
 }
 
-#how-it-works{
+#how-it-works {
     scroll-margin-top: 100px;
 }
 
@@ -945,15 +934,24 @@ ul {
     transform: translateY(-3px);
 }
 
+/* زرار الدارك مود */
 .theme-btn {
-    padding: 8px 16px;
+    padding: 12px 24px;
     background-color: #7138A5;
     color: #ffffff;
     border: none;
     border-radius: 999px;
+    font-size: 17px;
     font-weight: bold;
     cursor: pointer;
+    transition: 0.3s;
 }
+
+.theme-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    background-color: #542A86;
+}
+
 body.dark {
     background-color: #160F24;
     color: #F3E8FF;
@@ -1024,4 +1022,50 @@ body.dark .step h3 {
 
 body.dark .step p {
     color: #C9AEE8;
+}
+
+/* =========================
+   6. Language selector
+========================= */
+
+.lang-select {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    padding: 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.lang-select:hover .lang-icon {
+    transform: scale(1.1);
+}
+
+.lang-select .lang-icon {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+    transition: 0.4s;
+}
+
+.lang-select select {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.lang-select select option {
+    color: #51277F;
+    background-color: #FFFFFF;
 }

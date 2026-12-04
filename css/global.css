@@ -1,7 +1,7 @@
 /* =========================
    1. Reset and base
 ========================= */
-html{
+html {
     scroll-behavior: smooth;
 }
 
@@ -68,7 +68,7 @@ ul {
     object-fit: contain;
 }
 
-/* RTL: الخط يبقى على الشمال في العربي */
+
 [dir="rtl"] .logo {
     padding-right: 0;
     padding-left: 18px;
@@ -116,42 +116,16 @@ ul {
     color: #A66AE0;
 }
 
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
 /* =========================
    3. Footer (desktop)
 ========================= */
-
-
-
-.nav-icon img {
-    width: 30px;
-    height: 30px;
-    transition: 0.3s;
-}
-
-.nav-icon:hover img {
-    transform: rotate(12deg) scale(1.15);
-}
-
-.menu-toggle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 0;
-    background: none;
-    border: none;
-    cursor: pointer;
-}
-
-.menu-toggle img {
-    width: 40px;
-    height: 40px;
-    transition: 0.3s;
-}
-
-.menu-toggle:hover img {
-    transform: scale(1.12);
-}
-
 
 /* 404 */
 
@@ -275,7 +249,7 @@ ul {
 }
 
 /*---------------------------------------*/
-.footer-container{
+.footer-container {
     background-color: #d8d1e6;
 }
 
@@ -426,77 +400,76 @@ ul {
         gap: 15px;
     }
 
-    .nav-links li a,
-    .login-btn {
+    .nav-links li a {
         font-size: 18px;
     }
 
     .footer {
-            margin-top: 3px;
-            padding: 0 3% 0;
-            height: auto;
-            padding-top: 0;
-        }
+        margin-top: 3px;
+        padding: 0 3% 0;
+        height: auto;
+        padding-top: 0;
+    }
 
-        .footer-content {
-            flex-direction: column;
-            text-align: center;
-            gap: 1px;
-            padding-bottom: 0;
-            gap: 1px;
-            padding-bottom: 0;
-        }
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1px;
+        padding-bottom: 0;
+        gap: 1px;
+        padding-bottom: 0;
+    }
 
-        .footer-logo img {
-            width: 80px;
-            height: 80px;
-            max-width: 100px;
-            position: relative;
-            top: 17px;
+    .footer-logo img {
+        width: 80px;
+        height: 80px;
+        max-width: 100px;
+        position: relative;
+        top: 17px;
 
-        }
+    }
 
-        .footer p,
-        .footer a {
-            font-size: 10px;
-            line-height: 1.1;
-            position: relative;
-            left: 8px;
+    .footer p,
+    .footer a {
+        font-size: 10px;
+        line-height: 1.1;
+        position: relative;
+        left: 8px;
 
-        }
+    }
 
 
-        .quick-links span {
-            position: relative;
-            left: 11.4px;
-        }
+    .quick-links span {
+        position: relative;
+        left: 11.4px;
+    }
 
-        .footer h3,
-        .footer h4 {
-            font-size: 9px;
-            margin-bottom: 1px;
-            text-align: center;
-        }
+    .footer h3,
+    .footer h4 {
+        font-size: 9px;
+        margin-bottom: 1px;
+        text-align: center;
+    }
 
-        .social-icons {
-            margin: 4px 0;
-            gap: 4px;
-        }
+    .social-icons {
+        margin: 4px 0;
+        gap: 4px;
+    }
 
-        .social-icons a {
-            width: 25px;
-            height: 25px;
-        }
+    .social-icons a {
+        width: 25px;
+        height: 25px;
+    }
 
-        .social-icons img {
-            width: 23px;
-            height: 23px;
-        }
+    .social-icons img {
+        width: 23px;
+        height: 23px;
+    }
 
-        .copyright {
-            padding-top: 1px;
-            font-size: 10px;
-        }
+    .copyright {
+        padding-top: 1px;
+        font-size: 10px;
+    }
 }
 
 /* =========================
@@ -553,16 +526,6 @@ ul {
 
     .nav-links a.active {
         padding: 3px 6px;
-    }
-
-    .login-btn {
-        font-size: 16px;
-        gap: 3px;
-    }
-
-    .login-btn img {
-        width: 26px;
-        height: 26px;
     }
 
     /* Footer (phone) */
@@ -629,8 +592,136 @@ ul {
     }
 }
 
+#scroll-top-btn {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background-color: #7138A5;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(81, 39, 127, 0.35);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: 0.25s;
+    z-index: 999;
+}
+
+#scroll-top-btn.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+#scroll-top-btn:hover {
+    background-color: #51277F;
+    transform: translateY(-3px);
+}
+
+
+.theme-btn {
+    padding: 12px 24px;
+    background-color: #7138A5;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+body.dark {
+    background-color: #160F24;
+    color: #F3E8FF;
+    color-scheme: dark;
+}
+
+body.dark .navbar,
+body.dark .table-container,
+body.dark .form-section {
+    background-color: #241838;
+    border-color: #3B285C;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+    background-color: #2C1E44;
+    color: #F3E8FF;
+    border-color: #3B285C;
+}
+
+body.dark .error-container,
+body.dark .not-found,
+body.dark main {
+    background-color: #160F24;
+    color: #F3E8FF;
+}
+
+body.dark .error-container h1,
+body.dark .error-container h2,
+body.dark .not-found h1,
+body.dark .not-found h2 {
+    color: #F3E8FF;
+}
+
+body.dark .btn-outline,
+body.dark .secondary-btn {
+    background-color: #241838;
+    color: #F3E8FF;
+    border-color: #7138A5;
+}
+
+body.dark .nav-links li a {
+    color: #E9D5FF;
+}
+
+body.dark .nav-links a.active {
+    background-color: #3B285C;
+    color: #FFFFFF;
+}
+
+body.dark .form-group input,
+body.dark .form-group input:focus,
+body.dark .form-group input:-webkit-autofill,
+body.dark .form-group input:-webkit-autofill:hover,
+body.dark .form-group input:-webkit-autofill:focus {
+    background-color: #2C1E44 !important;
+    -webkit-box-shadow: 0 0 0 1000px #2C1E44 inset !important;
+    -webkit-text-fill-color: #F3E8FF !important;
+    color: #F3E8FF !important;
+}
+
+.theme-btn {
+    padding: 12px 24px;
+    background-color: #7138A5;
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.theme-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    background-color: #542A86;
+}
+
 /* =========================
+<<<<<<< HEAD
 6. Language 
+=======
+   6. Language
+>>>>>>> 3dce4f8 (last update 3)
 ========================= */
 
 .lang-select {
@@ -654,7 +745,7 @@ ul {
 .lang-select .lang-icon {
     width: 80px;
     height: 80px;
-    flex-shrink: 30;
+    flex-shrink: 0;
     transition: 0.4s;
 }
 
@@ -673,6 +764,7 @@ ul {
 .lang-select select option {
     color: #51277F;
     background-color: #FFFFFF;
+<<<<<<< HEAD
 }
 
 /* =========================
@@ -786,4 +878,6 @@ body.dark .form-group input:-webkit-autofill:focus {
 body.dark .lang-select select option {
     color: #F3E8FF;
     background-color: #241838;
+=======
+>>>>>>> 3dce4f8 (last update 3)
 }

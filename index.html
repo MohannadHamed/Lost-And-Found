@@ -1,212 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lost and Found</title>
     <link rel="stylesheet" href="css/style.css">
-
-
 </head>
+
 <body>
 
-    <nav class="navbar">
-
+    <header class="header">
+        <nav class="navbar">
 
             <div class="logo">
                 <img src="images/Purple_Lost_Found_Illustration_xlarge.png" alt="Lost and Found Logo">
             </div>
-
 
             <ul class="nav-links">
 
                 <li>
                     <a href="index.html" class="active">
                         <img src="images/home.png" alt="Home">
-                        Home
+                        <span data-i18n="home">Home</span>
                     </a>
                 </li>
 
                 <li>
                     <a href="#how-it-works">
                         <img src="images/how_it_works.png" alt="How it works">
-                        How it works
+                        <span data-i18n="howItWorks">How it works</span>
                     </a>
                 </li>
 
                 <li>
                     <a href="#categories">
                         <img src="images/categories-icon.png" alt="Categories">
-                        Categories
+                        <span data-i18n="categories">Categories</span>
                     </a>
                 </li>
 
                 <li>
                     <a href="dashboard.html">
                         <img src="images/dashboard.png" alt="Dashboard">
-                        Dashboard
+                        <span data-i18n="dashboard">Dashboard</span>
                     </a>
                 </li>
 
-                
-            </ul>   
-               
-            <button id="theme-toggle" class="theme-btn">Dark Mode</button>
+                <li>
+                    <a href="contact.html">
+                        <span data-i18n="contact">Contact Us</span>
+                    </a>
+                </li>
+
+            </ul>
+
+            <div class="nav-actions">
+
+                <label class="lang-select">
+                    <img src="images/languages.png" alt="" class="lang-icon">
+                    <select aria-label="Language">
+                        <option value="en">English</option>
+                        <option value="ar">العربية</option>
+                    </select>
+                </label>
+
+                <button id="theme-toggle" class="theme-btn" data-i18n="darkMode">Dark Mode</button>
+
+            </div>
 
         </nav>
     </header>
 
     <main>
+
         <section class="hero">
-        <div class="hero-content">
-            <p class="reveal" id="greeting"></p>
-            <p class="subtitle reveal">Find what you lost. Help others find theirs.</p>
-            <h1 class="reveal">Lost something? <br>
-                 Let's find it.</h1>
-            <p class="hero-description reveal">A simple reliable platform to report lost items, 
-                find missing belongings, and bring them back home.</p>
-                <a href="#browse" class="hero-button">Browse Items</a>
-            <a href="#report" class="hero-button">Report an Item</a>
-        </div>
-
-
-        <div class="hero-image reveal">
-            <img src="images/5789565380422802844.webp" alt="Search">
-        </div>
-    </section>
-    <section class="how-it-works reveal" id="how-it-works">
-        <h2>How It Works</h2>
-        <p class="section-description">Finding your lost items is easier than ever.</p>
-        <div class="steps">
-
-            <div class="step reveal">
-                <img src="images/search.png" alt="">
-                <h3>01. Search</h3>
-                <p>Browse through reported lost items.</p>
-            </div>
-            <div class="step reveal">
-                <img src="images/seo-report.png" alt="">
-                <h3>02. Report</h3>
-                <p>Report an item you lost or found.</p>
-            </div>
-            <div class="step reveal">
-                <img src="images/hired.png" alt="">
-                <h3>03. Reunite</h3>
-                <p>Connect with people and git items back.</p> 
-            </div>
-        </div>
-    </section>
-    <section class="categories reveal" id="categories">
-        <h2>Browse by category</h2>
-        <p class="section-description">Find what you're looking for by exploring our categories.</p>
-        <div class="category-container">
-
-            <a href="dashboard.html?category=Electronics" class="category-card reveal">
-                <img src="images/electronic-devices.png" alt="Electronics">
-                <h3>Electronics</h3>
-                <p>Phones, Laptobs, Headphones and Chargers.</p>
-            </a>
-            <a href="dashboard.html?category=Bags" class="category-card reveal">
-                <img src="images/school-bag.png" alt="Bags">
-                <h3>Bags</h3>
-                <p>Backpacks, handbags and more.</p>
-            </a>
-            <a href="dashboard.html?category=IDs%20%26%20Cards" class="category-card reveal">
-                <img src="images/credit.png" alt="IDs & Cards">
-                <h3>IDs & Cards</h3>
-                <p>Credit Cards and University ID.</p>
-            </a>
-            <a href="dashboard.html?category=Keys" class="category-card reveal">
-                <img src="images/key-chain.png" alt="Keys">
-                <h3>Keys</h3>
-                <p>Keys, Keychains and accessories.</p>
-            </a>
-            <a href="dashboard.html?category=Other" class="category-card reveal">
-                <img src="images/menu.png" alt="Other">
-                <h3>Other</h3>
-                <p>Wallets, Watches and other belongings.</p>
-            </a>
-        </div>
-    </section>
-    <section class="about" id="about">
-        <h3 class="reveal">About Lost & Found.</h3>
-        <p class="reveal">We believe every lost item deserves a second chance to find its way home</p>
-    </section>
-    </main>
-    
-     <div class="footer-container">
-     <footer class="footer">
-
-        <div class="footer-content">
-
-            <div class="footer-logo">
-                <span class="footer-logo-icon">♥</span>
-                <h2>Lost &amp;<br>Found</h2>
+            <div class="hero-content">
+                <p class="subtitle" data-i18n="herosubtitle">Find what you lost. Help others find theirs.</p>
+                <h1 data-i18n="herotitle">Lost something? Let's find it.</h1>
+                <p class="hero-description" data-i18n="herodescription">A simple reliable platform to report lost
+                    items, find missing belongings, and bring them back home.</p>
+                <a href="dashboard.html" class="hero-button" data-i18n="browseitems">Browse Items</a>
+                <a href="report.html" class="hero-button" data-i18n="reportitem">Report an Item</a>
             </div>
 
-            <div class="footer-description">
-                <p>
-                    Helping people reconnect
-                    <br>
-                    with their belongings. ♡
-                </p>
+            <div class="hero-image">
+                <img src="images/5789565380422802844.webp" alt="Lost items illustration">
             </div>
+        </section>
 
-            <div class="footer-links">
+        <section class="how-it-works reveal" id="how-it-works">
+            <h2 data-i18n="howtitle">How It Works</h2>
+            <p class="section-description" data-i18n="howdescription">Finding your lost items is easier than ever.</p>
 
-                <h3>Quick Links</h3>
+            <div class="steps">
 
-                <div class="quick-links">
-                    <a href="index.html">Home</a>
-                    <span>•</span>
-                    <a href="#">How it works</a>
-                    <span>•</span>
-                    <a href="#">Categories</a>
-                    <span>•</span>
-                    <a href="dashboard.html">Dashboard</a>
+                <div class="step reveal">
+                    <img src="images/search.png" alt="">
+                    <h3 data-i18n="search">01. Search</h3>
+                    <p data-i18n="searchdescription">Browse through reported lost items.</p>
                 </div>
-            </div>
-            <div class="footer-contact">
 
-                <h3>Contact</h3>
+                <div class="step reveal">
+                    <img src="images/seo-report.png" alt="">
+                    <h3 data-i18n="reportstep">02. Report</h3>
+                    <p data-i18n="reportdescription">Report an item you lost or found.</p>
+                </div>
 
-                <p>✉ &nbsp; Lost&Found@gmail.com</p>
-                <p>☎ &nbsp; +20 000 000 0000</p>
-
-            </div>
-
-            <div class="social-icons">
-
-                <a href="#" aria-label="Instagram">
-                    <img src="images/insta.png" alt="Instagram">
-                </a>
-
-                <a href="#" aria-label="Facebook">
-                    <img src="images/2023_Facebook_icon.svg.webp" alt="Facebook">
-                </a>
-
-                <a href="#" aria-label="YouTube">
-                    <img src="images/1384060.png" alt="YouTube">
-                </a>
-
-                <a href="#" aria-label="LinkedIn">
-                    <img src="images/LinkedIn_icon.svg.webp" alt="LinkedIn">
-                </a>
+                <div class="step reveal">
+                    <img src="images/hired.png" alt="">
+                    <h3 data-i18n="reunite">03. Reunite</h3>
+                    <p data-i18n="reunitedescription">Connect with people and get items back.</p>
+                </div>
 
             </div>
+        </section>
 
-        </div>
+        <section class="categories reveal" id="categories">
+            <h2 data-i18n="categorytitle">Browse by category</h2>
+            <p class="section-description" data-i18n="categorydescription">Find what you're looking for by exploring our
+                categories.</p>
 
-        <div class="copyright">
-            <p>© 2026 Lost &amp; Found. All rights reserved.</p>
-        </div>
+            <div class="category-container">
 
-    </footer>
+                <a href="dashboard.html?category=Electronics" class="category-card reveal">
+                    <img src="images/electronic-devices.png" alt="Electronics">
+                    <h3 data-i18n="electronics">Electronics</h3>
+                    <p data-i18n="electronicsdescription">Phones, Laptops, Headphones and Chargers.</p>
+                </a>
+
+                <a href="dashboard.html?category=Bags" class="category-card reveal">
+                    <img src="images/school-bag.png" alt="Bags">
+                    <h3 data-i18n="bags">Bags</h3>
+                    <p data-i18n="bagsdescription">Backpacks, handbags and more.</p>
+                </a>
+
+                <a href="dashboard.html?category=IDs%20%26%20Cards" class="category-card reveal">
+                    <img src="images/credit.png" alt="IDs & Cards">
+                    <h3 data-i18n="ids">IDs & Cards</h3>
+                    <p data-i18n="idsdescription">Credit Cards and University ID.</p>
+                </a>
+
+                <a href="dashboard.html?category=Keys" class="category-card reveal">
+                    <img src="images/key-chain.png" alt="Keys">
+                    <h3 data-i18n="keys">Keys</h3>
+                    <p data-i18n="keysdescription">Keys, Keychains and accessories.</p>
+                </a>
+
+                <a href="dashboard.html?category=Other" class="category-card reveal">
+                    <img src="images/menu.png" alt="Other">
+                    <h3 data-i18n="other">Other</h3>
+                    <p data-i18n="otherdescription">Wallets, Watches and other belongings.</p>
+                </a>
+
+            </div>
+        </section>
+
+        <section class="about" id="about">
+            <h3 class="reveal" data-i18n="abouttitle">About Lost & Found.</h3>
+            <p class="reveal" data-i18n="aboutdescription">We believe every lost item deserves a second chance to find
+                its way home</p>
+        </section>
+
+    </main>
+
+    <div class="footer-container">
+        <footer class="footer">
+
+            <div class="footer-content">
+
+                <div class="footer-logo">
+                    <img src="images/Purple_Lost_Found_Illustration_xlarge.png" alt="Lost and Found Logo">
+                </div>
+
+                <div class="footer-description">
+                    <p data-i18n="helping">Helping people reconnect with their belongings. ♡</p>
+                </div>
+
+                <div class="footer-links">
+
+                    <h3 data-i18n="quickLinks">Quick Links</h3>
+
+                    <div class="quick-links">
+                        <a href="index.html" data-i18n="home">Home</a>
+                        <span>•</span>
+                        <a href="#how-it-works" data-i18n="howItWorks">How it works</a>
+                        <span>•</span>
+                        <a href="#categories" data-i18n="categories">Categories</a>
+                        <span>•</span>
+                        <a href="dashboard.html" data-i18n="dashboard">Dashboard</a>
+                        <span>•</span>
+                        <a href="contact.html" data-i18n="contact">Contact Us</a>
+                    </div>
+
+                </div>
+
+                <div class="footer-contact">
+
+                    <h3 data-i18n="contactTitle">Contact</h3>
+
+                    <p>✉ &nbsp; Lost&Found@gmail.com</p>
+                    <p>☎ &nbsp; +20 000 000 0000</p>
+
+                </div>
+
+                <div class="social-icons">
+
+                    <a href="#" aria-label="Instagram">
+                        <img src="images/insta.png" alt="Instagram">
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <img src="images/2023_Facebook_icon.svg.webp" alt="Facebook">
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <img src="images/1384060.png" alt="YouTube">
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <img src="images/LinkedIn_icon.svg.webp" alt="LinkedIn">
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="copyright">
+                <p data-i18n="copyright">© 2026 Lost &amp; Found. All rights reserved.</p>
+            </div>
+
+        </footer>
     </div>
-    
+
     <button id="scroll-top-btn" aria-label="Scroll to top">↑</button>
 
-    <script src="js/landing.js"></script>
     <script src="js/shared.js"></script>
+    <script src="js/language.js"></script>
+    <script src="js/landing.js"></script>
+
 </body>
+
 </html>

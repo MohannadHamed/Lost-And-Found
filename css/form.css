@@ -1,3 +1,14 @@
+/* =========================
+   Report form styles
+========================= */
+html[lang="ar"] body,
+html[lang="ar"] .form-group input,
+html[lang="ar"] .form-group select,
+html[lang="ar"] .form-group textarea,
+html[lang="ar"] .form-actions button {
+  font-family: Tahoma, Arial, sans-serif;
+}
+
 .form-section {
   max-width: 820px;
   margin: 28px auto 48px;
@@ -10,6 +21,7 @@
 
 .form-header {
   margin-bottom: 22px;
+  text-align: start;
 }
 
 .form-header h2 {
@@ -39,6 +51,7 @@
   color: #51277F;
   font-size: 15px;
   font-weight: bold;
+  text-align: start;
 }
 
 .form-group input,
@@ -52,14 +65,17 @@
   border-radius: 10px;
   font-family: inherit;
   font-size: 15px;
+  text-align: start;
   transition: 0.25s;
 }
+
 
 .form-group input[name="contact"],
 .form-group input[type="date"] {
   direction: ltr;
 }
 
+<<<<<<< HEAD
 .form-group input::placeholder,
 .form-group textarea::placeholder {
   text-align: start;
@@ -96,3 +112,55 @@
     cursor: pointer;
     box-shadow: 0 4px 12px #D5B6EA;
   }
+=======
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #7138A5;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(133, 56, 165, 0.15);
+}
+
+textarea {
+  height: 70px;
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin-top: 22px;
+}
+
+.form-actions button {
+  padding: 11px 28px;
+  color: #ffffff;
+  background-color: #7138A5;
+  border: none;
+  border-radius: 999px;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 12px #D5B6EA;
+  transition: 0.25s;
+}
+
+.form-actions button:hover {
+  background-color: #542A86;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+  .form-section {
+    margin: 18px 3% 36px;
+    padding: 22px 18px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+>>>>>>> 3dce4f8 (last update 3)
