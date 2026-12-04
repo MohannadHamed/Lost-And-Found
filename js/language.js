@@ -26,7 +26,7 @@ const translations = {
 
         // Home page
         herosubtitle: "Find what you lost. Help others find theirs",
-        herotitle: "Lost something? Let's find it",
+        herotitle: "Lost something?<br>Let's find it.",
         herodescription: "A simple reliable platform to report lost items, find missing belongings, and bring them back home.",
         browseitems: "Browse Items",
         reportitem: "Report an Item",
@@ -96,7 +96,7 @@ const translations = {
 
         // 404 page
         errorLabel: "خطأ 404",
-        oops: "عذراً! هذه الصفحة ضاعت.",
+        oops: "عذراً! هذه الصفحة غير موجودة.",
         notFoundText: "بحثنا في كل مكان، لكن الصفحة التي تبحث عنها غير موجودة أو تم نقلها.",
         backHome: "الرجوع للرئيسية",
         goDashboard: "الذهاب للوحة التحكم",
@@ -160,15 +160,16 @@ function setLanguage(lang) {
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
 
-    // النصوص العادية
+
     document.querySelectorAll("[data-i18n]").forEach(function (el) {
         const key = el.getAttribute("data-i18n");
         if (translations[lang][key] !== undefined) {
-            el.textContent = translations[lang][key];
+            el.innerHTML = translations[lang][key];
         }
     });
 
-    // placeholder في الـ inputs
+
+
     document.querySelectorAll("[data-i18n-placeholder]").forEach(function (el) {
         const key = el.getAttribute("data-i18n-placeholder");
         if (translations[lang][key] !== undefined) {
