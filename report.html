@@ -80,7 +80,7 @@
             <p id="form-subtitle" data-i18n="formSubtitle">Enter the details of lost or found item</p>
         </div>
 
-        <form id="item-form" novalidate>
+        <form id="item-form">
             <input type="hidden" id="edit-item-id" name="id">
 
             <div class="form-grid">
@@ -133,7 +133,7 @@
 
                 <div class="form-group">
                     <label for="item-contact" data-i18n="contactInfo">Contact info</label>
-                    <input type="text" id="item-contact" name="contact" placeholder="Enter your phone number"
+                    <input type="number" id="item-contact" name="contact" placeholder="Enter your phone number"
                         data-i18n-placeholder="contactPlaceholder" required>
                 </div>
 
